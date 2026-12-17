@@ -1,4 +1,4 @@
-const VERSION='0.1.0-alpha.3';
+const VERSION='0.1.0-alpha.4';
 const CACHE='NoteLog-'+VERSION;
 const FILES=['index.html','app.js','sw.js','manifest.webmanifest','icon-192.png','icon-512.png'];
 const url=f=>new URL(f,self.registration.scope).href;
